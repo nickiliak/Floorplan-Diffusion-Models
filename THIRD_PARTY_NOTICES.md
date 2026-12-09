@@ -2,7 +2,7 @@
 
 The following files are adapted from HouseDiffusion
 (https://github.com/aminshabani/house_diffusion) and are NOT covered by the
-MIT License above. They remain under HouseDiffusion's original terms:
+MIT License in LICENSE. They remain under HouseDiffusion's original terms:
 non-commercial use only; for research purposes, GPL v3.
 
   src/floorplan_diffusion/models/gaussian_diffusion.py
