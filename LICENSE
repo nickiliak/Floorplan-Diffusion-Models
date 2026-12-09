@@ -19,21 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-
-Third-party code
-
-The following files are adapted from HouseDiffusion
-(https://github.com/aminshabani/house_diffusion) and are NOT covered by the
-MIT License above. They remain under HouseDiffusion's original terms:
-non-commercial use only; for research purposes, GPL v3.
-
-  src/floorplan_diffusion/models/gaussian_diffusion.py
-  src/floorplan_diffusion/models/nn.py
-  src/floorplan_diffusion/models/resample.py
-  src/floorplan_diffusion/models/respace.py
-  src/floorplan_diffusion/models/transformer.py
-
-Git submodules under external/ (house_diffusion, ResPlan) are separate projects
-under their own licenses.

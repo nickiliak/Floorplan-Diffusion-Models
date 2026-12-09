@@ -70,4 +70,4 @@ DTU Special Course — Diffusion Models for Floorplan Data Generation
 [HouseDiffusion](https://github.com/aminshabani/house_diffusion)
 (`src/floorplan_diffusion/models/{gaussian_diffusion,nn,resample,respace,transformer}.py`),
 which remain under HouseDiffusion's terms: non-commercial, research use under GPL v3.
-Submodules in `external/` keep their own licenses. See [LICENSE](LICENSE) for details.
+Submodules in `external/` keep their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
